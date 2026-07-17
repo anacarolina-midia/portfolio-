@@ -171,23 +171,27 @@ nav{
 .formato-visual{
   position:relative;
   display:flex;align-items:center;justify-content:center;
-  padding:3rem 2rem;min-height:520px;
+  padding:3rem 2rem;min-height:min(520px,55vw);
   background:var(--bg-dark);
   overflow:hidden;
 }
-.phones-stack{position:relative;width:100%;height:460px;display:flex;align-items:center;justify-content:center;z-index:2;}
+.phones-stack{position:relative;width:100%;height:min(460px,50vw);display:flex;align-items:center;justify-content:center;z-index:2;overflow:visible;}
 .phone-wrap{
   position:absolute;
   border-radius:26px;overflow:hidden;
   border:0.5px solid rgba(255,255,255,0.15);
-  width:235px;aspect-ratio:9/16;
+  width:min(235px,28vw);aspect-ratio:9/16;
   display:flex;flex-direction:column;
   align-items:flex-start;justify-content:flex-end;
   padding:10px;
   box-shadow:0 30px 80px rgba(0,0,0,0.6),0 0 0 1px rgba(255,255,255,0.05);
 }
-.phone-wrap:first-child{transform:rotate(-7deg) translateX(-65px) translateY(14px);z-index:1;}
-.phone-wrap:last-child{transform:rotate(4deg) translateX(55px) translateY(-14px);z-index:2;}
+.phone-wrap:first-child{transform:rotate(-7deg) translate(min(-65px,-7vw),min(14px,1.5vw));z-index:1;}
+.phone-wrap:last-child{transform:rotate(4deg) translate(min(55px,6vw),min(-14px,-1.5vw));z-index:2;}
+/* Post: 4:5 aspect ratio */
+.post-format{aspect-ratio:4/5;width:min(210px,25vw);border-radius:16px;}
+.post-format:first-child{transform:rotate(-5deg) translate(min(-55px,-6vw),min(10px,1vw));z-index:1;}
+.post-format:last-child{transform:rotate(3deg) translate(min(45px,5vw),min(-10px,-1vw));z-index:2;}
 .phone-play{
   position:absolute;top:50%;left:50%;transform:translate(-50%,-60%);
   width:30px;height:30px;border-radius:50%;
@@ -258,23 +262,23 @@ nav{
 .case-visual{
   position:relative;
   display:flex;align-items:center;justify-content:center;
-  padding:2.5rem 1.5rem;min-height:500px;
+  padding:2.5rem 1.5rem;min-height:min(500px,52vw);
   background:var(--bg-dark);
   overflow:hidden;
 }
-.case-phones-stack{position:relative;width:100%;height:440px;display:flex;align-items:center;justify-content:center;z-index:2;}
+.case-phones-stack{position:relative;width:100%;height:min(440px,48vw);display:flex;align-items:center;justify-content:center;z-index:2;overflow:visible;}
 .case-phone{
   position:absolute;
   border-radius:24px;overflow:hidden;
   border:0.5px solid rgba(255,255,255,0.15);
-  width:235px;aspect-ratio:9/16;
+  width:min(235px,27vw);aspect-ratio:9/16;
   display:flex;flex-direction:column;
   align-items:flex-start;justify-content:flex-end;
   padding:10px;
   box-shadow:0 28px 75px rgba(0,0,0,0.65),0 0 0 1px rgba(255,255,255,0.04);
 }
-.case-phone:first-child{transform:rotate(-5deg) translateX(-60px) translateY(12px);z-index:1;}
-.case-phone:last-child{transform:rotate(4deg) translateX(52px) translateY(-12px);z-index:2;}
+.case-phone:first-child{transform:rotate(-5deg) translate(min(-60px,-7vw),min(12px,1.5vw));z-index:1;}
+.case-phone:last-child{transform:rotate(4deg) translate(min(52px,6vw),min(-12px,-1.5vw));z-index:2;}
 .case-phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
 
 .case-info{
@@ -533,6 +537,41 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
   transition:background .2s, transform .2s;
 }
 .image-lightbox-close:hover{background:rgba(0,0,0,0.8);transform:scale(1.1);}
+
+/* ── PACOTES ── */
+#pacotes{padding:7rem 0;background:var(--white);}
+.pacotes-table{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;border:0.5px solid var(--border);overflow:hidden;border-radius:var(--radius-sm);}
+.pacotes-col{display:flex;flex-direction:column;}
+.pacotes-col-destaque{background:rgba(184,137,74,0.06);}
+.pacotes-header-cell{padding:1.75rem 1.5rem;border-bottom:0.5px solid var(--border);min-height:130px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;}
+.pacotes-col:not(.pacotes-labels) .pacotes-header-cell{border-left:0.5px solid var(--border);}
+.pacotes-label-title{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-weight:500;justify-content:flex-end;}
+.pacotes-badge-popular{position:absolute;top:1rem;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--white);background:var(--accent);padding:3px 10px;border-radius:20px;white-space:nowrap;font-weight:500;}
+.pacotes-plan-name{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:500;color:var(--text);margin-bottom:0.3rem;line-height:1.2;}
+.pacotes-plan-keys{font-size:10px;letter-spacing:0.06em;color:var(--accent);font-weight:400;margin-bottom:0.4rem;}
+.pacotes-plan-desc{font-size:12px;color:var(--muted);font-weight:300;line-height:1.5;}
+.pacotes-row{padding:0.85rem 1.5rem;border-bottom:0.5px solid var(--border);font-size:13px;color:var(--text);font-weight:300;display:flex;align-items:center;}
+.pacotes-col:not(.pacotes-labels) .pacotes-row{border-left:0.5px solid var(--border);justify-content:center;}
+.pacotes-row-last{border-bottom:none;}
+.check{color:var(--accent);font-size:15px;font-weight:600;}
+.cross{color:rgba(122,106,95,0.35);font-size:15px;}
+.pacotes-btn-cell{padding:1.25rem 1.5rem;display:flex;align-items:center;justify-content:center;border-left:0.5px solid var(--border);}
+.pacotes-labels .pacotes-btn-cell{border-left:none;}
+.pacotes-btn{display:inline-flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text);border:0.5px solid var(--border);padding:10px 18px;border-radius:20px;text-decoration:none;font-weight:500;transition:background .2s,color .2s,border-color .2s;white-space:nowrap;}
+.pacotes-btn:hover{background:var(--accent);color:var(--white);border-color:var(--accent);}
+.pacotes-btn-destaque{background:var(--accent);color:var(--white);border-color:var(--accent);}
+.pacotes-btn-destaque:hover{background:#9a7038;border-color:#9a7038;}
+.pacotes-nota{font-size:12px;color:var(--muted);font-weight:300;margin-top:1.5rem;font-style:italic;}
+.pacotes-closing{font-size:14px;color:var(--muted);font-weight:300;font-style:italic;text-align:center;margin-top:2rem;line-height:1.7;max-width:600px;margin-left:auto;margin-right:auto;}
+.pacotes-mobile{display:none;flex-direction:column;gap:1.5rem;}
+.pacote-card{background:var(--bg);border:0.5px solid var(--border);border-radius:var(--radius-sm);padding:2rem;position:relative;}
+.pacote-card-destaque{background:rgba(184,137,74,0.06);border-color:var(--accent);}
+.pacote-card-name{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;color:var(--text);margin-bottom:0.3rem;margin-top:0.5rem;}
+.pacote-card-keys{font-size:11px;letter-spacing:0.06em;color:var(--accent);margin-bottom:0.5rem;}
+.pacote-card-desc{font-size:13px;color:var(--muted);font-weight:300;margin-bottom:1.25rem;line-height:1.6;}
+.pacote-list{list-style:none;margin-bottom:1.5rem;display:flex;flex-direction:column;gap:0.6rem;}
+.pacote-list li{font-size:13px;color:var(--text);font-weight:300;display:flex;align-items:center;gap:8px;}
+@media(max-width:900px){.pacotes-table{display:none;}.pacotes-mobile{display:flex;}}
 </style>
 </head>
 <body>
@@ -544,6 +583,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#servicos">Serviços</a></li>
     <li><a href="#formatos">Formatos</a></li>
+    <li><a href="#pacotes">Pacotes</a></li>
     <li><a href="#cases">Cases</a></li>
     <li><a href="#contato">Contato</a></li>
   </ul>
@@ -610,7 +650,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
     <div class="step"><h3 class="step-title">Imersão e <em>diagnóstico</em></h3><p class="step-text">Estudo a fundo a marca, o público e os objetivos. O briefing não é uma formalidade — é o alicerce de tudo.</p></div>
     <div class="step"><h3 class="step-title">Direcionamento <em>estratégico</em></h3><p class="step-text">Defino posicionamento, linha editorial e direcionamento criativo com coerência e propósito comunicacional.</p></div>
     <div class="step"><h3 class="step-title">Produção de <em>conteúdo</em></h3><p class="step-text">Desenvolvo conteúdos pensados para clareza, consistência e conexão genuína com o público da marca.</p></div>
-    <div class="step"><h3 class="step-title">Acompanhamento e ajuste</h3><p class="step-text">Monitoro resultados e faço ajustes contínuos para manter performance e posicionamento alinhados.</p></div>
+    <div class="step"><h3 class="step-title">Acompanhamento <em>e ajuste</em></h3><p class="step-text">Monitoro resultados e faço ajustes contínuos para manter performance e posicionamento alinhados.</p></div>
   </div>
   </div>
 </section>
@@ -659,11 +699,32 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
   </div>
 </section>
 
-<!-- FORMATO: STORY -->
+<!-- FORMATO: POST -->
 <div class="formato-block">
   <div class="formato-card reveal">
     <div class="formato-visual">
-      <!-- Inserir vídeo: videos/story-mockup.mp4 -->
+      <!-- Inserir imagens: videos/post-1.png e videos/post-2.png -->
+      <div class="phones-stack">
+        <div class="phone-wrap post-format" style="background:#1a1510;">
+          <img src="videos/post-1.png" alt="Exemplo de Post" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div class="phone-wrap post-format" style="background:#2a1f18;">
+          <img src="videos/post-2.png" alt="Exemplo de Post" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        </div>
+      </div>
+    </div>
+    <div class="formato-info">
+      <div class="fmt-badge">Formato</div>
+      <h2 class="fmt-title">Post</h2>
+      <p class="fmt-tagline">O rosto da sua marca</p>
+      <p class="fmt-desc">Posts são publicações permanentes no feed — e é exatamente isso que os diferencia. Enquanto os stories passam, o post constrói o perfil da marca, comunica posicionamento e serve como vitrine para quem chega pela primeira vez.</p>
+      <div class="fmt-ideal"><em>Ideal para: lançamentos, apresentação de serviços, conteúdo de valor, datas comemorativas e fortalecimento da identidade visual da marca.</em></div>
+    </div>
+  </div>
+
+<!-- FORMATO: STORY -->
+  <div class="formato-card reverse reveal">
+    <div class="formato-visual">
       <div class="phones-stack">
         <div class="phone-wrap bg-story">
           <img src="videos/story-1.png" alt="Exemplo de Story" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
@@ -683,9 +744,8 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
   </div>
 
   <!-- FORMATO: ADS -->
-  <div class="formato-card reverse reveal">
+  <div class="formato-card reveal">
     <div class="formato-visual">
-      <!-- Inserir vídeos: videos/ads-mockup.mp4 -->
       <div class="phones-stack">
         <div class="phone-wrap bg-ads">
           <video src="videos/ads-1.mp4" autoplay muted loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></video>
@@ -705,9 +765,8 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
   </div>
 
   <!-- FORMATO: VIRAIS -->
-  <div class="formato-card reveal">
+  <div class="formato-card reverse reveal">
     <div class="formato-visual">
-      <!-- Inserir vídeos: videos/virais-mockup.mp4 -->
       <div class="phones-stack">
         <div class="phone-wrap bg-viral">
           <video src="videos/virais-1.mp4" autoplay muted loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></video>
@@ -726,6 +785,155 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
     </div>
   </div>
 </div>
+
+<!-- PACOTES -->
+<section id="pacotes">
+  <div class="container-layout">
+    <div class="sec-label reveal">Como podemos trabalhar juntos</div>
+    <h2 class="section-title reveal" style="font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,52px);font-weight:400;color:var(--text);line-height:1.1;margin-bottom:0.75rem;">Pacotes pensados para o <em style="font-style:italic;color:var(--accent);">momento</em> da sua marca</h2>
+    <p class="section-desc reveal" style="font-size:15px;color:var(--muted);line-height:1.8;font-weight:300;margin-bottom:3rem;">Do essencial ao acompanhamento completo.</p>
+
+    <!-- DESKTOP TABLE -->
+    <div class="pacotes-table reveal">
+      <div class="pacotes-col pacotes-labels">
+        <div class="pacotes-header-cell pacotes-label-title">O que está incluído</div>
+        <div class="pacotes-row">Gestão de redes sociais</div>
+        <div class="pacotes-row">Planejamento editorial</div>
+        <div class="pacotes-row">Criação de conteúdo — posts e stories</div>
+        <div class="pacotes-row">Publicação</div>
+        <div class="pacotes-row">Criação de conteúdo — Reels</div>
+        <div class="pacotes-row">Atendimento de redes *</div>
+        <div class="pacotes-row">Monitoramento e análise</div>
+        <div class="pacotes-row">Proposta ativa de conteúdo</div>
+        <div class="pacotes-row">Direção de videomaker (1x/mês)</div>
+        <div class="pacotes-row pacotes-row-last">Acompanhamento prioritário</div>
+        <div class="pacotes-btn-cell"></div>
+      </div>
+
+      <div class="pacotes-col">
+        <div class="pacotes-header-cell">
+          <div class="pacotes-plan-name">Essencial</div>
+          <div class="pacotes-plan-keys">Digital · Consistência · Identidade</div>
+          <div class="pacotes-plan-desc">Para a marca que precisa existir bem no digital.</div>
+        </div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row pacotes-row-last"><span class="cross">✗</span></div>
+        <div class="pacotes-btn-cell"><a href="https://wa.me/5531998372929?text=Ol%C3%A1!%20Conheci%20os%20servi%C3%A7os%20da%20ANC%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20plano%20Essencial." class="pacotes-btn" target="_blank" rel="noopener noreferrer">Quero saber mais</a></div>
+      </div>
+
+      <div class="pacotes-col pacotes-col-destaque">
+        <div class="pacotes-header-cell">
+          <div class="pacotes-badge-popular">Mais procurado</div>
+          <div class="pacotes-plan-name">Completo</div>
+          <div class="pacotes-plan-keys">Presença real · Conteúdo · Redes diversas</div>
+          <div class="pacotes-plan-desc">Para a marca que quer crescer com consistência.</div>
+        </div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row"><span class="cross">✗</span></div>
+        <div class="pacotes-row pacotes-row-last"><span class="cross">✗</span></div>
+        <div class="pacotes-btn-cell"><a href="https://wa.me/5531998372929?text=Ol%C3%A1!%20Conheci%20os%20servi%C3%A7os%20da%20ANC%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20plano%20Completo." class="pacotes-btn pacotes-btn-destaque" target="_blank" rel="noopener noreferrer">Quero saber mais</a></div>
+      </div>
+
+      <div class="pacotes-col">
+        <div class="pacotes-header-cell">
+          <div class="pacotes-plan-name">Movimento Plus</div>
+          <div class="pacotes-plan-keys">Performance · Proatividade · Prioridade</div>
+          <div class="pacotes-plan-desc">Para a marca que quer avançar com apoio total.</div>
+        </div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row"><span class="check">✓</span></div>
+        <div class="pacotes-row pacotes-row-last"><span class="check">✓</span></div>
+        <div class="pacotes-btn-cell"><a href="https://wa.me/5531998372929?text=Ol%C3%A1!%20Conheci%20os%20servi%C3%A7os%20da%20ANC%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20plano%20Movimento%20Plus." class="pacotes-btn" target="_blank" rel="noopener noreferrer">Quero saber mais</a></div>
+      </div>
+    </div>
+
+    <!-- MOBILE CARDS -->
+    <div class="pacotes-mobile reveal">
+      <div class="pacote-card">
+        <div class="pacote-card-name">Essencial</div>
+        <div class="pacote-card-keys">Digital · Consistência · Identidade</div>
+        <div class="pacote-card-desc">Para a marca que precisa existir bem no digital.</div>
+        <ul class="pacote-list">
+          <li><span class="check">✓</span> Gestão de redes sociais</li>
+          <li><span class="check">✓</span> Planejamento editorial</li>
+          <li><span class="check">✓</span> Criação de conteúdo — posts e stories</li>
+          <li><span class="check">✓</span> Publicação</li>
+          <li><span class="cross">✗</span> Criação de conteúdo — Reels</li>
+          <li><span class="cross">✗</span> Atendimento de redes *</li>
+          <li><span class="cross">✗</span> Monitoramento e análise</li>
+          <li><span class="cross">✗</span> Proposta ativa de conteúdo</li>
+          <li><span class="cross">✗</span> Direção de videomaker (1x/mês)</li>
+          <li><span class="cross">✗</span> Acompanhamento prioritário</li>
+        </ul>
+        <a href="https://wa.me/5531998372929?text=Ol%C3%A1!%20Conheci%20os%20servi%C3%A7os%20da%20ANC%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20plano%20Essencial." class="pacotes-btn" target="_blank" rel="noopener noreferrer">Quero saber mais</a>
+      </div>
+
+      <div class="pacote-card pacote-card-destaque">
+        <div class="pacotes-badge-popular">Mais procurado</div>
+        <div class="pacote-card-name">Completo</div>
+        <div class="pacote-card-keys">Presença real · Conteúdo · Redes diversas</div>
+        <div class="pacote-card-desc">Para a marca que quer crescer com consistência.</div>
+        <ul class="pacote-list">
+          <li><span class="check">✓</span> Gestão de redes sociais</li>
+          <li><span class="check">✓</span> Planejamento editorial</li>
+          <li><span class="check">✓</span> Criação de conteúdo — posts e stories</li>
+          <li><span class="check">✓</span> Publicação</li>
+          <li><span class="check">✓</span> Criação de conteúdo — Reels</li>
+          <li><span class="check">✓</span> Atendimento de redes *</li>
+          <li><span class="check">✓</span> Monitoramento e análise</li>
+          <li><span class="cross">✗</span> Proposta ativa de conteúdo</li>
+          <li><span class="cross">✗</span> Direção de videomaker (1x/mês)</li>
+          <li><span class="cross">✗</span> Acompanhamento prioritário</li>
+        </ul>
+        <a href="https://wa.me/5531998372929?text=Ol%C3%A1!%20Conheci%20os%20servi%C3%A7os%20da%20ANC%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20plano%20Completo." class="pacotes-btn pacotes-btn-destaque" target="_blank" rel="noopener noreferrer">Quero saber mais</a>
+      </div>
+
+      <div class="pacote-card">
+        <div class="pacote-card-name">Movimento Plus</div>
+        <div class="pacote-card-keys">Performance · Proatividade · Prioridade</div>
+        <div class="pacote-card-desc">Para a marca que quer avançar com apoio total.</div>
+        <ul class="pacote-list">
+          <li><span class="check">✓</span> Gestão de redes sociais</li>
+          <li><span class="check">✓</span> Planejamento editorial</li>
+          <li><span class="check">✓</span> Criação de conteúdo — posts e stories</li>
+          <li><span class="check">✓</span> Publicação</li>
+          <li><span class="check">✓</span> Criação de conteúdo — Reels</li>
+          <li><span class="check">✓</span> Atendimento de redes *</li>
+          <li><span class="check">✓</span> Monitoramento e análise</li>
+          <li><span class="check">✓</span> Proposta ativa de conteúdo</li>
+          <li><span class="check">✓</span> Direção de videomaker (1x/mês)</li>
+          <li><span class="check">✓</span> Acompanhamento prioritário</li>
+        </ul>
+        <a href="https://wa.me/5531998372929?text=Ol%C3%A1!%20Conheci%20os%20servi%C3%A7os%20da%20ANC%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20plano%20Movimento%20Plus." class="pacotes-btn" target="_blank" rel="noopener noreferrer">Quero saber mais</a>
+      </div>
+    </div>
+
+    <p class="pacotes-nota reveal">* Atendimento de redes: primeiro contato e direcionamento.</p>
+    <p class="pacotes-closing reveal">"Cada projeto é único — o escopo e o investimento são definidos junto com você, conforme o objetivo da sua marca."</p>
+  </div>
+</section>
 
 <!-- CASES -->
 <section id="cases">
@@ -876,32 +1084,6 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
   </div>
 </section>
 
-<!-- DIFERENCIAIS -->
-<section id="diferenciais">
-  <div class="container-layout">
-  <div class="sec-label reveal">Diferenciais</div>
-  <h2 class="dif-title reveal">Por que trabalhar <em>comigo</em></h2>
-  <div class="dif-grid reveal">
-    <div class="dif-card">
-      <h3 class="dif-card-title">Visão de <em>negócio</em></h3>
-      <p class="dif-card-text">Formação em Administração com MBA em Marketing — conteúdo criado com estratégia, não por instinto.</p>
-    </div>
-    <div class="dif-card">
-      <h3 class="dif-card-title">Escuta <em>ativa</em></h3>
-      <p class="dif-card-text">Defino posicionamento, linha editorial e direcionamento criativo com coerência e propósito comunicacional.</p>
-    </div>
-    <div class="dif-card">
-      <h3 class="dif-card-title"><em>Adaptabilidade</em></h3>
-      <p class="dif-card-text">Desenvolvo conteúdos pensados para clareza, consistência e conexão genuína com o público da marca.</p>
-    </div>
-    <div class="dif-card">
-      <h3 class="dif-card-title"><em>Consistência</em></h3>
-      <p class="dif-card-text">Monitoro resultados e faço ajustes contínuos para manter performance e posicionamento alinhados.</p>
-    </div>
-  </div>
-  </div>
-</section>
-
 <!-- EXPERIÊNCIA -->
 <section id="experiencia">
   <div class="container-layout">
@@ -936,7 +1118,6 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
       <span class="marquee-item">Celflex</span><span class="marquee-dot">·</span>
       <span class="marquee-item">Tigus Móveis</span><span class="marquee-dot">·</span>
       <span class="marquee-item">Voll</span><span class="marquee-dot">·</span>
-      <!-- duplicado para loop contínuo -->
       <span class="marquee-item">Nesher</span><span class="marquee-dot">·</span>
       <span class="marquee-item">Tabone</span><span class="marquee-dot">·</span>
       <span class="marquee-item">Notável</span><span class="marquee-dot">·</span>
@@ -963,6 +1144,32 @@ footer p{font-size:11px;color:rgba(255,255,255,.2);letter-spacing:.06em;}
       <span class="marquee-item">Celflex</span><span class="marquee-dot">·</span>
       <span class="marquee-item">Tigus Móveis</span><span class="marquee-dot">·</span>
       <span class="marquee-item">Voll</span><span class="marquee-dot">·</span>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais">
+  <div class="container-layout">
+  <div class="sec-label reveal">Diferenciais</div>
+  <h2 class="dif-title reveal">Por que trabalhar <em>comigo</em></h2>
+  <div class="dif-grid reveal">
+    <div class="dif-card">
+      <h3 class="dif-card-title">Visão de <em>negócio</em></h3>
+      <p class="dif-card-text">Formação em Administração com MBA em Marketing — conteúdo criado com estratégia, não por instinto.</p>
+    </div>
+    <div class="dif-card">
+      <h3 class="dif-card-title">Escuta <em>ativa</em></h3>
+      <p class="dif-card-text">Defino posicionamento, linha editorial e direcionamento criativo com coerência e propósito comunicacional.</p>
+    </div>
+    <div class="dif-card">
+      <h3 class="dif-card-title"><em>Adaptabilidade</em></h3>
+      <p class="dif-card-text">Desenvolvo conteúdos pensados para clareza, consistência e conexão genuína com o público da marca.</p>
+    </div>
+    <div class="dif-card">
+      <h3 class="dif-card-title"><em>Consistência</em></h3>
+      <p class="dif-card-text">Monitoro resultados e faço ajustes contínuos para manter performance e posicionamento alinhados.</p>
     </div>
   </div>
   </div>
