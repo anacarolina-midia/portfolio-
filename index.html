@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ana Carolina Santiago · Criadora de Conteúdo</title>
-<meta name="description" content="Portfólio de Ana Carolina Santiago — criadora de conteúdo especializada em vídeos curtos, design para redes sociais e copy. Reels, trends, anúncios, posts e stories.">
+<title>Ana Carolina Santiago · Social Media &amp; Produtora de Vídeos</title>
+<meta name="description" content="Portfólio de Ana Carolina Santiago, Social Media e Produtora de Vídeos. Criação de conteúdo, edição audiovisual e comunicação criativa para marcas.">
 <meta name="theme-color" content="#2a1a10">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ana Carolina Santiago · Criadora de Conteúdo">
-<meta property="og:description" content="Vídeos curtos, design para redes e copy — conteúdo criado com estratégia, criatividade e cuidado com cada detalhe.">
+<meta property="og:title" content="Ana Carolina Santiago · Social Media &amp; Produtora de Vídeos">
+<meta property="og:description" content="Criação de conteúdo, edição audiovisual e comunicação criativa para marcas.">
 <meta property="og:url" content="https://anacarolina-midia.github.io/portfolio-/">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a10'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='22' fill='%23d4aa70'%3EANC%3C/text%3E%3C/svg%3E">
@@ -305,6 +305,328 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
   .hero-bg{font-size:44vw;}
   .btn{padding:14px 24px;}
 }
+
+/* ══ OPÇÃO B ══ */
+#hero{min-height:auto;display:block;text-align:left;padding:9.5rem 0 5rem;}
+.heroB{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;}
+.heroB-text>*{animation:fadeUp .7s ease forwards;opacity:0;}
+.heroB-eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;animation-delay:.1s;}
+.heroB-name{font-family:var(--serif);font-size:22px;font-weight:500;color:var(--text);margin-bottom:1.75rem;animation-delay:.15s;}
+.heroB-name em{font-style:italic;color:var(--accent);}
+.heroB-title{font-family:var(--serif);font-size:clamp(40px,5.2vw,72px);font-weight:400;line-height:1.05;letter-spacing:-.015em;color:var(--text);margin-bottom:1.75rem;animation-delay:.25s;}
+.heroB-title em{display:block;font-style:italic;font-weight:300;color:var(--accent);}
+.heroB-desc{font-size:16px;color:var(--muted);line-height:1.8;max-width:470px;font-weight:300;animation-delay:.35s;}
+.heroB-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:2.25rem;animation-delay:.45s;}
+.heroB-reel{position:relative;display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:2.5rem 1.5rem 1.75rem;border-radius:28px;background:var(--bg-dark);background:radial-gradient(120% 85% at 50% 35%,#4a2f1d,var(--bg-dark) 65%);animation:fadeUp .8s .3s ease forwards;opacity:0;}
+.reel{position:relative;display:block;width:min(270px,62vw);aspect-ratio:9/16;border:0.5px solid rgba(255,255,255,.18);padding:0;border-radius:26px;overflow:hidden;cursor:pointer;background:#1a1008;box-shadow:0 30px 80px rgba(0,0,0,.55);transition:transform .4s cubic-bezier(.2,.8,.2,1);}
+.reel:hover{transform:translateY(-4px) scale(1.01);}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.reel-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(255,250,243,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%232a1a10'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:transform .25s,opacity .25s;opacity:.92;}
+.reel:hover .reel-play{transform:scale(1.08);opacity:1;}
+.reel-label{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent-soft);}
+
+#indicadores{background:var(--bg);border-top:0.5px solid var(--border);border-bottom:0.5px solid var(--border);}
+.statsbar{display:grid;grid-template-columns:repeat(3,1fr);}
+.statsbar-item{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:2rem 1rem;text-align:center;}
+.statsbar-item + .statsbar-item{border-left:0.5px solid var(--border);}
+.statsbar-num{font-family:var(--serif);font-size:42px;line-height:1;color:var(--accent);font-weight:400;}
+.statsbar-lbl{font-size:12px;letter-spacing:.06em;color:var(--muted);}
+
+/* anatomia com mais destaque */
+#anatomia{padding:8rem 0;}
+#anatomia .sec-title{font-size:clamp(38px,5vw,64px);}
+.anat-intro{color:rgba(255,255,255,.82);font-size:16px;}
+.anat-mark{color:rgba(255,255,255,.8);font-size:15px;padding:1.15rem 1.4rem;border-left-width:3px;}
+.anat-list.playing .anat-mark:not(.active){opacity:.5;}
+.anat-mark.active{background:rgba(212,170,112,.16);color:#fff;border-left-color:var(--accent-soft);box-shadow:inset 0 0 0 1px rgba(212,170,112,.35);}
+.anat-mark.active .anat-text strong{color:var(--accent-soft);}
+.anat-time{font-size:13px;font-weight:500;}
+.anat-text strong{font-size:24px;}
+.anat-now{display:none;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bg-dark);background:var(--accent-soft);padding:3px 9px;border-radius:20px;margin-bottom:.45rem;width:max-content;}
+.anat-list.playing .anat-mark.active .anat-now{display:block;}
+.anat-phone{border-color:rgba(212,170,112,.45);}
+
+/* especialidades + formatos unificados */
+#servicos{padding-bottom:3.5rem;}
+#formatos{padding-top:1.5rem;}
+.formatos-header{margin-bottom:2.5rem;}
+.fmt-heading{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:400;color:var(--text);}
+.fmt-heading em{font-style:italic;color:var(--accent);}
+
+/* sobre: experiência */
+.exp-card{background:var(--white);border:0.5px solid var(--border);padding:1.4rem 1.75rem;border-radius:var(--radius-sm);}
+.exp-main{border-left:3px solid var(--accent);}
+.exp-title{font-family:var(--serif);font-size:26px;font-weight:400;color:var(--text);margin-top:.5rem;line-height:1.15;}
+.exp-role{font-size:14px;color:var(--muted);line-height:1.6;margin-top:.3rem;}
+.exp-main .exp-role{color:var(--accent);font-weight:500;}
+.exp-list{list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:.5rem;}
+.exp-list li{position:relative;padding-left:1.1rem;font-size:14px;color:var(--muted);line-height:1.55;}
+.exp-list li::before{content:'';position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:var(--accent);}
+
+@media (prefers-reduced-motion:reduce){.heroB-text>*,.heroB-reel{opacity:1;animation:none;}}
+@media(max-width:900px){
+  #hero{padding:7rem 0 3rem;}
+  .heroB{grid-template-columns:1fr;gap:2.5rem;}
+  .heroB-reel{padding:2rem 1rem 1.5rem;}
+  .reel{width:min(230px,60vw);}
+  .statsbar-item{padding:1.4rem .4rem;}
+  .statsbar-num{font-size:32px;}
+  .statsbar-lbl{font-size:11px;}
+  #anatomia{padding:4.5rem 0;}
+  /* player acompanha a leitura no celular */
+  .anat-player{position:sticky;top:60px;z-index:2;max-width:none;margin:0 -5.6%;padding:.75rem 0 .9rem;background:var(--bg-dark);display:flex;flex-direction:column;align-items:center;box-shadow:0 14px 24px -12px rgba(0,0,0,.6);}
+  .anat-phone{height:38vh;height:38svh;aspect-ratio:9/16;border-radius:16px;}
+  .anat-timeline{width:70%;margin-top:.8rem;}
+  .anat-text strong{font-size:21px;}
+}
+
+/* primeira tela — ajuste conforme referência */
+#hero{padding:8.5rem 0 3rem;}
+.heroB{grid-template-columns:1.25fr .75fr;gap:3rem;}
+.heroB-eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;margin-bottom:1.5rem;}
+.heroB-title{font-size:clamp(44px,6.2vw,92px);line-height:1.04;margin-bottom:2rem;}
+.heroB-desc{font-size:17px;max-width:520px;color:var(--muted);font-weight:400;}
+.heroB-actions{margin-top:2.5rem;}
+.heroB-actions .btn{padding:18px 34px;font-size:13px;}
+.heroB-reel{background:none;padding:0;border-radius:0;gap:1.25rem;justify-self:center;}
+.reel{width:min(330px,72vw);aspect-ratio:3/5;border:0;border-radius:26px;background:var(--bg-soft);box-shadow:0 30px 70px rgba(42,26,16,.22),0 6px 18px rgba(42,26,16,.10);}
+.reel-play{width:74px;height:74px;margin:-37px 0 0 -37px;background-color:#fffaf3;opacity:1;}
+.reel-label{color:var(--text);font-weight:500;letter-spacing:.3em;}
+.reel-mono{position:absolute;top:.5rem;right:-7.5rem;width:118px;height:118px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:38px;font-style:italic;color:var(--accent);letter-spacing:-.02em;}
+.reel-mono::before{content:'';position:absolute;inset:0;border-radius:50%;border:1px solid var(--accent);border-top-color:transparent;border-left-color:transparent;transform:rotate(-20deg);opacity:.7;}
+.reel-mono::after{content:'';position:absolute;inset:0;border-radius:50%;border:1px solid var(--accent);border-bottom-color:transparent;border-right-color:transparent;border-top-color:transparent;transform:rotate(-20deg);opacity:.7;}
+#indicadores{border:0;padding:0 0 3.5rem;}
+.statsbar{display:flex;align-items:center;justify-content:center;}
+.statsbar::before,.statsbar::after{content:'';flex:1;height:1px;background:rgba(110,94,83,.35);}
+.statsbar-item{padding:.5rem 3.5rem;gap:.5rem;}
+.statsbar-item + .statsbar-item{border-left:1px solid rgba(110,94,83,.35);}
+.statsbar-num{font-size:60px;}
+.statsbar-lbl{font-size:14px;letter-spacing:0;color:var(--muted);}
+#hero .container-layout,#indicadores .container-layout{max-width:1560px;padding:0 6%;}
+.heroB{grid-template-columns:1.35fr .65fr;}
+.heroB-title{font-size:clamp(44px,5.3vw,88px);}
+.heroB-title em{white-space:nowrap;}
+.statsbar-lbl{white-space:nowrap;}
+#hero{padding:7.5rem 0 2.5rem;overflow:visible;}
+.heroB-title{font-weight:500;}
+.heroB-title em{font-weight:400;}
+@media(min-width:901px){.reel{width:auto;height:min(550px,58vh);}}
+@media(max-width:1400px){.reel-mono{display:none;}}
+@media(max-width:1100px){.statsbar-item{padding:.5rem 2rem;}.statsbar-num{font-size:48px;}}
+@media(max-width:900px){
+  #hero{padding:7rem 0 2.5rem;}
+  .heroB{grid-template-columns:1fr;}
+  .reel{width:min(270px,68vw);}
+  .statsbar{display:grid;grid-template-columns:repeat(3,1fr);}
+  .statsbar::before,.statsbar::after{display:none;}
+  .statsbar-item{padding:.75rem .4rem;}
+  .statsbar-num{font-size:34px;}
+  .statsbar-lbl{font-size:11px;white-space:normal;}
+  .heroB-title em{white-space:normal;}
+  #hero .container-layout,#indicadores .container-layout{padding:0 5%;}
+  #indicadores{padding-bottom:2.5rem;}
+}
+
+/* primeira tela — refinamentos */
+.heroB{grid-template-columns:1.2fr .8fr;gap:2.5rem;}
+.heroB-title{line-height:.95;}
+.heroB-title em{margin-top:.06em;}
+.heroB-reel{justify-self:start;}
+.reel{aspect-ratio:9/16;}
+@media(min-width:901px){.reel{height:min(625px,62vh);}}
+.reel-mono{right:-9.6rem;}
+.reel-mono::before,.reel-mono::after{opacity:.38;}
+@media(max-width:900px){.heroB{grid-template-columns:1fr;gap:2.5rem;}.heroB-reel{justify-self:center;}.reel{width:min(300px,74vw);}}
+
+/* trabalhos: cabeçalho em duas colunas */
+#trabalhos{padding-top:4.5rem;}
+.casesB{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3rem;align-items:center;margin-bottom:3rem;max-width:1320px;padding:0 6%;}
+.casesB .sec-title{white-space:nowrap;}
+.casesB-right{border-left:1px solid rgba(168,122,63,.45);padding:1.5rem 0 1.5rem 3rem;}
+.casesB-right .sec-sub{font-size:16px;line-height:1.7;}
+.casesB-right .cases-note{line-height:1.6;}
+.casesB-right .sec-sub{margin-top:0;max-width:none;color:var(--text);font-weight:400;}
+.casesB-right .cases-note{font-weight:400;color:var(--muted);font-size:14px;margin-top:1rem;}
+@media(max-width:900px){
+  #trabalhos{padding-top:3.5rem;}
+  .casesB{grid-template-columns:1fr;gap:1.5rem;margin-bottom:2.5rem;padding:0 5%;}
+  .casesB .sec-title{white-space:normal;}
+  .casesB-right{border-left:0;border-top:1px solid rgba(168,122,63,.45);padding:1.5rem 0 0;}
+}
+
+/* frase de fechamento dos trabalhos em 2 linhas */
+.versatil{max-width:1320px;margin-top:0;padding:2.25rem 5% 4.5rem;}
+.versatil p{max-width:1080px;font-size:clamp(20px,2.15vw,28px);text-wrap:balance;}
+@media(max-width:900px){.versatil p{text-wrap:wrap;}}
+
+/* anatomia: vídeo à esquerda, etapas em cartões (2 colunas) */
+#anatomia{padding:5rem 0;}
+#anatomia .container-layout{max-width:1320px;padding:0 6%;}
+#anatomia .sec-title{font-size:clamp(34px,4.2vw,56px);line-height:1;}
+#anatomia .sec-title br{display:block;}
+.anat-intro{max-width:none;margin:1rem 0 2.25rem;}
+.anat-list{display:grid;grid-template-columns:1fr;gap:1rem;}
+.anat-list li{display:flex;}
+.anat-mark{position:relative;display:grid;grid-template-columns:auto 1fr;column-gap:.9rem;row-gap:.6rem;align-items:center;align-content:start;width:100%;border:1px solid rgba(212,170,112,.22);border-left-width:1px;border-radius:14px;background:rgba(255,255,255,.035);padding:1.15rem 1.3rem 1.25rem;}
+.anat-mark:hover{background:rgba(255,255,255,.07);border-color:rgba(212,170,112,.4);}
+.anat-mark.active{border-color:var(--accent-soft);box-shadow:none;}
+.anat-text{display:contents;}
+.anat-time{width:auto;padding:3px 11px;border:1px solid rgba(212,170,112,.75);border-radius:20px;font-size:12px;letter-spacing:.04em;line-height:1.3;}
+.anat-text strong{display:block;margin:0;font-size:24px;line-height:1.1;}
+.anat-desc{grid-column:1 / -1;font-size:14.5px;line-height:1.6;}
+.anat-now{position:absolute;top:-10px;right:14px;margin:0;}
+@media(min-width:901px){
+  .anat-grid{grid-template-columns:auto 1fr;gap:2.5rem;align-items:start;}
+  .anat-player{position:sticky;top:88px;padding-right:2.5rem;border-right:1px solid rgba(212,170,112,.25);}
+  .anat-phone{height:min(545px,66vh);aspect-ratio:9/16;}
+  .anat-list{grid-template-columns:1fr 1fr;}
+  .anat-list li:last-child:nth-child(odd){grid-column:1 / -1;}
+}
+
+/* ══ galeria de trabalhos: faixa contínua ══ */
+#mais-trabalhos{padding:5rem 0 3.5rem;overflow:hidden;}
+.galB-header{margin-bottom:1.25rem;}
+.galB-header .sec-title{white-space:nowrap;}
+.galB{position:relative;}
+.galB.reveal{transform:none;}
+.galB-viewport{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;padding:1.75rem 0 2rem;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);}
+.galB-viewport::-webkit-scrollbar{display:none;}
+.galB-track{display:flex;gap:1.1rem;width:max-content;}
+.galB .gal-item{flex:none;width:clamp(150px,13.4vw,232px);border-radius:18px;box-shadow:0 12px 28px rgba(42,26,16,.16);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;}
+.galB .gal-item:hover,.galB .gal-item:focus-visible{transform:scale(1.02);box-shadow:0 18px 40px rgba(42,26,16,.24);}
+.galB .gal-item::after{z-index:2;}
+.gal-play{display:none;}
+.gal-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none;}
+.gal-play{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(255,250,243,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.5 7v10l8-5z' fill='%232a1a10'/%3E%3C/svg%3E") center/24px no-repeat;box-shadow:0 6px 18px rgba(0,0,0,.28);opacity:.85;transition:transform .3s,opacity .3s,background-color .3s;z-index:1;}
+.galB .gal-item:hover .gal-play,.galB .gal-item:focus-visible .gal-play{transform:scale(1.14);opacity:1;background-color:#fffaf3;}
+.galB .gal-name{padding:3.2rem .9rem .95rem;background:linear-gradient(transparent,rgba(20,10,5,.78));}
+.galB .gal-name>span{display:block;border-left:2px solid var(--accent-soft);padding-left:.6rem;font-size:14px;font-weight:600;line-height:1.25;letter-spacing:0;}
+.galB .gal-name small{display:block;font-size:12px;font-weight:400;opacity:.85;margin-top:2px;}
+.galB-arrow{position:absolute;top:50%;z-index:3;width:50px;height:50px;margin-top:-34px;border-radius:50%;border:0.5px solid var(--border);background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a1a10' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 8px 22px rgba(42,26,16,.16);cursor:pointer;transition:transform .25s,box-shadow .25s,background-color .25s;}
+.galB-arrow:hover{transform:scale(1.07);box-shadow:0 10px 26px rgba(42,26,16,.24);}
+.galB-next{right:2.2%;}
+.galB-prev{left:2.2%;}
+.galB-prev{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a1a10' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E");rotate:180deg;}
+.galB-pause{display:none;margin:0 auto;width:34px;height:34px;border-radius:50%;border:1px solid rgba(168,122,63,.5);background:transparent;cursor:pointer;position:relative;opacity:.75;transition:opacity .2s,background-color .2s;}
+.galB-pause:hover{opacity:1;background:rgba(168,122,63,.1);}
+.galB-pause::before,.galB-pause::after{content:'';position:absolute;top:11px;width:3px;height:10px;background:var(--accent);border-radius:1px;}
+.galB-pause::before{left:11px;}
+.galB-pause::after{right:11px;}
+.galB-pause[aria-pressed="true"]::before{left:13px;top:10px;width:0;height:0;background:none;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent var(--accent);border-radius:0;}
+.galB-pause[aria-pressed="true"]::after{display:none;}
+/* setas no vídeo ampliado */
+.lightbox-nav{display:none;position:absolute;top:50%;margin-top:-26px;width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E") center/24px no-repeat;cursor:pointer;z-index:11;transition:background-color .2s,transform .2s;}
+.lightbox.active.has-nav .lightbox-nav{display:block;}
+.lightbox-nav:hover{background-color:rgba(0,0,0,.8);transform:scale(1.08);}
+.lightbox-next{right:max(14px,4vw);}
+.lightbox-prev{left:max(14px,4vw);rotate:180deg;}
+@media(max-width:900px){
+  #mais-trabalhos{padding:3.5rem 0 2.5rem;}
+  .galB-header .sec-title{white-space:normal;}
+  .galB .gal-item{width:min(44vw,200px);}
+  .galB-track{gap:.8rem;}
+  .galB-viewport{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);}
+  .galB-arrow{width:40px;height:40px;margin-top:-30px;background-size:18px;}
+  .lightbox-nav{width:42px;height:42px;margin-top:-21px;background-size:20px;}
+  .lightbox-next{right:6px;}
+  .lightbox-prev{left:6px;}
+}
+
+/* ══ especialidades: destaque + lista ══ */
+#servicos{padding:5.5rem 0 6.5rem;}
+#servicos .container-layout,#formatos .formatos-header{max-width:1200px;width:90%;padding:0;}
+.espB{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:1.25rem;margin-top:2.75rem;align-items:stretch;}
+.espB-main{background:var(--bg-dark);background:radial-gradient(130% 100% at 20% 0%,#4a2f1d,var(--bg-dark) 70%);color:#fff;border-radius:20px;padding:3rem 3rem 2.75rem;display:flex;flex-direction:column;justify-content:center;box-shadow:0 22px 50px rgba(42,26,16,.22);}
+.espB-main-icon{width:54px;height:54px;color:var(--accent-soft);margin-bottom:1.25rem;}
+.espB-main-icon svg,.espB-icon svg{width:100%;height:100%;display:block;}
+.espB-kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-soft);margin-bottom:1rem;}
+.espB-main-title{font-family:var(--serif);font-size:clamp(34px,3.4vw,48px);font-weight:400;line-height:1.05;margin-bottom:1.25rem;}
+.espB-main-text{font-size:16px;line-height:1.7;color:rgba(255,255,255,.86);font-weight:300;max-width:460px;}
+.espB-pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem;}
+.espB-pills span{font-size:13px;color:#fff;border:1px solid rgba(212,170,112,.7);border-radius:30px;padding:8px 18px;}
+.espB-list{display:grid;grid-template-rows:repeat(3,1fr);gap:1.1rem;}
+.espB-row{display:flex;align-items:center;background:var(--bg-soft);border-radius:18px;padding:1.6rem 2rem 1.6rem 0;}
+.espB-icon{flex:none;width:52px;height:52px;margin:0 2rem;padding:12px;color:var(--accent);border:1px solid rgba(168,122,63,.55);border-radius:12px;background:rgba(255,250,243,.6);}
+.espB-body{border-left:1px solid rgba(168,122,63,.4);padding-left:2rem;}
+.espB-name{font-family:var(--serif);font-size:26px;font-weight:500;color:var(--text);line-height:1.15;margin-bottom:.4rem;}
+.espB-text{font-size:14.5px;line-height:1.65;color:var(--muted);max-width:520px;}
+@media(max-width:900px){
+  #servicos{padding:4rem 0 3.5rem;}
+  .espB{grid-template-columns:1fr;}
+  .espB-main{padding:2.25rem 1.75rem;}
+  .espB-list{grid-template-rows:none;}
+  .espB-row{padding:1.4rem 1.25rem 1.4rem 0;}
+  .espB-icon{width:44px;height:44px;margin:0 1.1rem;padding:10px;}
+  .espB-body{padding-left:1.1rem;}
+  .espB-name{font-size:22px;}
+}
+
+/* sobre (opção B) */
+#sobre{padding:6rem 0 5.5rem;}
+#sobre .container-layout{max-width:1200px;width:90%;padding:0;}
+.sobreB-top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:3.5rem;align-items:center;}
+.sobreB-top .sec-title{margin-bottom:2rem;}
+.sobreB-top .sobre-text p{color:var(--text);font-size:15.5px;line-height:1.7;max-width:46rem;text-wrap:pretty;}
+.sobreB-top .sobre-text p:last-child{margin-bottom:0;}
+.sobreB-top .sobre-text p strong{font-weight:600;}
+.sobreB-photo{border-radius:22px;overflow:hidden;aspect-ratio:900/944;background:var(--bg-alt,#ece5d8);}
+.sobreB-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+.sobreB-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:3rem;}
+.sobreB-card{display:flex;align-items:center;background:rgba(255,250,243,.6);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.25rem 1.25rem 1.4rem;min-width:0;}
+.sobreB-icon{flex:none;width:30px;height:30px;color:var(--accent);margin-right:1.1rem;}
+.sobreB-icon svg{width:100%;height:100%;display:block;}
+.sobreB-body{border-left:1px solid rgba(168,122,63,.45);padding-left:1.1rem;min-width:0;}
+.sobreB-body .stat-lbl{font-size:10px;letter-spacing:.14em;color:var(--text);font-weight:500;}
+.sobreB-title{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--text);line-height:1.2;margin-top:.3rem;}
+.sobreB-sub{font-size:12.5px;color:var(--muted);line-height:1.4;margin-top:.15rem;}
+.sobreB-body .tools{margin-top:.5rem;gap:8px;}
+.sobreB-body .tool{padding:6px 13px;}
+.sobreB-quote{display:flex;align-items:center;justify-content:center;gap:2.5rem;margin-top:3.25rem;font-family:var(--serif);font-size:25px;font-style:italic;font-weight:300;color:var(--text);line-height:1.45;text-align:center;}
+.sobreB-quote::before,.sobreB-quote::after{content:'';flex:none;width:72px;height:1px;background:var(--accent);}
+@media(max-width:1100px){.sobreB-cards{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:900px){
+  #sobre{padding:4.5rem 0;}
+  .sobreB-top{grid-template-columns:1fr;gap:2.25rem;}
+  .sobreB-photo{max-width:340px;}
+  .sobreB-quote{font-size:20px;gap:1.25rem;}
+  .sobreB-quote::before,.sobreB-quote::after{width:28px;}
+  .sobreB-quote br{display:none;}
+}
+@media(max-width:560px){.sobreB-cards{grid-template-columns:1fr;}.sobreB-quote::before,.sobreB-quote::after{display:none;}}
+
+/* marcas (opção B) */
+#marcas .container-layout{max-width:1200px;width:90%;padding:0;}
+#marcas .marquee-wrap{-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);}
+
+/* contato (opção B) */
+#contato{padding:6.5rem 0 4.5rem;}
+#contato .sec-title{font-size:clamp(34px,5.2vw,68px);margin-bottom:1.5rem;}
+#contato .sec-sub{max-width:36rem;font-size:17px;line-height:1.6;color:rgba(255,255,255,.88);text-wrap:balance;}
+.ctaB{display:flex;flex-direction:column;align-items:center;gap:2rem;margin-top:2.75rem;}
+.ctaB-main{display:inline-flex;align-items:center;gap:1.1rem;padding:1.15rem 2.75rem;border-radius:16px;background:linear-gradient(180deg,#c48f55,#a87a3f);color:#fff;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .2s,filter .2s;}
+.ctaB-main:hover{transform:translateY(-2px);filter:brightness(1.08);}
+.ctaB-main svg{width:30px;height:30px;flex:none;}
+.ctaB-links{display:flex;align-items:center;justify-content:center;}
+.ctaB-link{display:inline-flex;align-items:center;gap:.7rem;padding:.35rem 3rem;color:rgba(255,255,255,.92);text-decoration:none;font-size:17px;transition:color .2s;}
+.ctaB-link+.ctaB-link{border-left:1px solid rgba(212,170,112,.6);}
+.ctaB-link:hover{color:var(--accent-soft,#d4aa70);}
+.ctaB-ico{width:20px;height:20px;flex:none;color:#e9cfa6;}
+.ctaB-arrow{width:15px;height:15px;flex:none;color:#d4aa70;transition:transform .2s;}
+.ctaB-link:hover .ctaB-arrow{transform:translate(2px,-2px);}
+.ctaB-main:focus-visible,.ctaB-link:focus-visible{outline:2px solid #d4aa70;outline-offset:4px;}
+footer.footB{display:block;padding:0 4.5% 2rem;border-top:0;}
+.footB-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid rgba(196,143,85,.75);padding-top:1.75rem;}
+footer.footB .footB-name{font-family:var(--serif);font-size:22px;letter-spacing:0;color:#fff;}
+footer.footB .footB-name em{color:#d4aa70;}
+footer.footB .footB-role{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8);}
+@media(max-width:700px){
+  #contato{padding:4.5rem 0 3.5rem;}
+  .ctaB-main{padding:1rem 1.5rem;font-size:12px;letter-spacing:.1em;gap:.8rem;}
+  .ctaB-main svg{width:24px;height:24px;}
+  .ctaB-link{padding:.35rem 1.4rem;font-size:15px;}
+  .footB-inner{flex-direction:column;text-align:center;}
+}
 </style>
 </head>
 <body>
@@ -315,9 +637,9 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
   <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
   <ul class="nav-links" id="navLinks">
     <li><a href="#trabalhos">Trabalhos</a></li>
-    <li><a href="#formatos">Formatos</a></li>
+    <li><a href="#anatomia">Anatomia</a></li>
+    <li><a href="#servicos">Especialidades</a></li>
     <li><a href="#sobre">Sobre</a></li>
-    <li><a href="#servicos">O que eu faço</a></li>
     <li><a href="#contato">Contato</a></li>
   </ul>
 </nav>
@@ -325,34 +647,45 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
 <main>
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-bg" aria-hidden="true">ANC</div>
-  <div class="container-layout" style="width:100%;position:relative;z-index:1;">
-    <div class="hero-content">
-      <p class="hero-eyebrow">Portfólio Criativo</p>
-      <h1 class="hero-name">Ana Carolina</h1>
-      <span class="hero-name-italic">Santiago</span>
-      <p class="hero-desc">Criadora de conteúdo. Transformo material bruto em vídeos que prendem o olhar, e ideias soltas em posts, stories e legendas com a cara de cada marca.</p>
-      <div class="hero-pills">
-        <span class="pill">Edição de vídeo</span>
-        <span class="pill">Design para redes</span>
-        <span class="pill">Copy e legendas</span>
-        <span class="pill">Direção de gravação</span>
-      </div>
-      <div class="hero-actions">
+  <div class="container-layout heroB">
+    <div class="heroB-text">
+      <p class="heroB-eyebrow">Social Media &amp; Produção Audiovisual</p>
+      <h1 class="heroB-title">Conteúdo com<br>identidade.<em>Vídeos com intenção.</em></h1>
+      <p class="heroB-desc">Transformo ideias em narrativas visuais, unindo estratégia, criatividade e sensibilidade para conectar marcas e pessoas.</p>
+      <div class="heroB-actions">
         <a href="#trabalhos" class="btn btn-primary">Ver trabalhos ↓</a>
         <a href="#contato" class="btn btn-ghost">Contato</a>
       </div>
     </div>
+    <div class="heroB-reel">
+      <span class="reel-mono" aria-hidden="true">ANC</span>
+      <button class="reel" id="reelBtn" type="button" data-full="videos/showreel.mp4" aria-label="Assistir showreel ampliado">
+        <video data-src="videos/showreel.mp4" poster="videos/posters/showreel.jpg" muted loop playsinline preload="none"></video>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- INDICADORES -->
+<section id="indicadores" aria-label="Indicadores de experiência">
+  <div class="container-layout statsbar">
+    <div class="statsbar-item"><span class="statsbar-num">45+</span><span class="statsbar-lbl">Marcas atendidas em conteúdo</span></div>
+    <div class="statsbar-item"><span class="statsbar-num">10+</span><span class="statsbar-lbl">Segmentos diferentes</span></div>
+    <div class="statsbar-item"><span class="statsbar-num">MBA</span><span class="statsbar-lbl">Marketing, Criatividade e Inovação</span></div>
   </div>
 </section>
 
 <!-- TRABALHOS -->
 <section id="trabalhos">
-  <div class="container-layout cases-header">
-    <div class="sec-label reveal">Trabalhos selecionados</div>
-    <h2 class="sec-title reveal">Cada marca pede<br>uma <em>linguagem</em> diferente</h2>
-    <p class="sec-sub reveal">Seis marcas, seis universos. Em cada uma, o desafio foi encontrar o tom, o ritmo e a estética que fazem o público parar e prestar atenção.</p>
-    <p class="cases-note reveal">Conteúdos criados por mim como criadora de conteúdo na agência Melquior.</p>
+  <div class="container-layout cases-header casesB">
+    <div class="casesB-left">
+      <div class="sec-label reveal">Trabalhos selecionados</div>
+      <h2 class="sec-title reveal">Cada marca pede<br>uma <em>linguagem</em> diferente</h2>
+    </div>
+    <div class="casesB-right reveal">
+      <p class="sec-sub">Seis marcas, seis universos. Em cada uma, o desafio foi encontrar o tom, o ritmo e a estética que fazem o público parar e prestar atenção.</p>
+      <p class="cases-note">Conteúdos criados por mim como Social Media &amp; Produtora de Vídeos na agência Melquior.</p>
+    </div>
   </div>
 
   <!-- MARINA GRILL -->
@@ -362,7 +695,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo Marina Grill 1"><video data-src="videos/marina-grill.mp4" poster="videos/posters/marina-grill.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo Marina Grill 2"><video data-src="videos/marina-grill-2.mp4" poster="videos/posters/marina-grill-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="case-info">
       <div class="case-seg">Restaurante</div>
@@ -383,7 +716,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo NIC Cosméticos 1"><video data-src="videos/nic-cosmeticos.mp4" poster="videos/posters/nic-cosmeticos.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo NIC Cosméticos 2"><video data-src="videos/nic-cosmeticos-2.mp4" poster="videos/posters/nic-cosmeticos-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="case-info">
       <div class="case-seg">Beleza e cosméticos</div>
@@ -404,7 +737,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo Zanzar 1"><video data-src="videos/zanzar.mp4" poster="videos/posters/zanzar.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo Zanzar 2"><video data-src="videos/zanzar-2.mp4" poster="videos/posters/zanzar-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="case-info">
       <div class="case-seg">Mídia e publicidade</div>
@@ -425,7 +758,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo Voll 1"><video data-src="videos/voll.mp4" poster="videos/posters/voll.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo Voll 2"><video data-src="videos/voll-2.mp4" poster="videos/posters/voll-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="case-info">
       <div class="case-seg">Arquitetura e interiores</div>
@@ -446,7 +779,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo Mel Santa Bárbara 1"><video data-src="videos/mel-santa-barbara.mp4" poster="videos/posters/mel-santa-barbara.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo Mel Santa Bárbara 2"><video data-src="videos/mel-santa-barbara-2.mp4" poster="videos/posters/mel-santa-barbara-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="case-info">
       <div class="case-seg">Produto alimentício</div>
@@ -467,7 +800,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo Strong 1"><video data-src="videos/strong.mp4" poster="videos/posters/strong.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo Strong 2"><video data-src="videos/strong-2.mp4" poster="videos/posters/strong-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="case-info">
       <div class="case-seg">Indústria</div>
@@ -486,40 +819,6 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
   </div>
 </section>
 
-<!-- MAIS TRABALHOS -->
-<section id="mais-trabalhos">
-  <div class="container-layout">
-    <div class="sec-label reveal">Mais trabalhos</div>
-    <h2 class="sec-title reveal">Outras marcas,<br>outros <em>desafios</em></h2>
-    <p class="gal-intro reveal">Uma seleção de vídeos que criei para outros clientes da Melquior, de saúde a indústria. Clique para assistir com som.</p>
-
-    <button class="gal-item gal-wide wide-format reveal" type="button" aria-label="Assistir vídeo institucional Nesher"><video data-src="videos/mais/nesher-institucional.mp4" poster="videos/posters/mais/nesher-institucional.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Nesher <small>· Vídeo institucional</small></span></button>
-
-    <div class="gal-grid" id="galGrid">
-      <button class="gal-item" type="button" aria-label="Assistir vídeo Luanna Pacheco Psicóloga"><video data-src="videos/mais/luanna-pacheco.mp4" poster="videos/posters/mais/luanna-pacheco.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Luanna Pacheco Psicóloga</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo Uai Farma"><video data-src="videos/mais/uai-farma.mp4" poster="videos/posters/mais/uai-farma.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Uai Farma</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo Diva Princess"><video data-src="videos/mais/diva-princess.mp4" poster="videos/posters/mais/diva-princess.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Diva Princess</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo Kromos"><video data-src="videos/mais/kromos.mp4" poster="videos/posters/mais/kromos.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Kromos</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo Tako Capotaria"><video data-src="videos/mais/tako.mp4" poster="videos/posters/mais/tako.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Tako Capotaria</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo IGEO"><video data-src="videos/mais/igeo.mp4" poster="videos/posters/mais/igeo.jpg" muted loop playsinline preload="none"></video><span class="gal-name">IGEO</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo Mads"><video data-src="videos/mais/mads.mp4" poster="videos/posters/mais/mads.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Mads</span></button>
-      <button class="gal-item" type="button" aria-label="Assistir vídeo JP Planejados"><video data-src="videos/mais/jp-planejados.mp4" poster="videos/posters/mais/jp-planejados.jpg" muted loop playsinline preload="none"></video><span class="gal-name">JP Planejados</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Refrimar"><video data-src="videos/mais/refrimar.mp4" poster="videos/posters/mais/refrimar.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Refrimar</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Incoterminas"><video data-src="videos/mais/incoterminas.mp4" poster="videos/posters/mais/incoterminas.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Incoterminas</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo TicPull"><video data-src="videos/mais/ticpull.mp4" poster="videos/posters/mais/ticpull.jpg" muted loop playsinline preload="none"></video><span class="gal-name">TicPull</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Contagem Embalagens"><video data-src="videos/mais/contagem-embalagens.mp4" poster="videos/posters/mais/contagem-embalagens.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Contagem Embalagens</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Vimaster"><video data-src="videos/mais/vimaster.mp4" poster="videos/posters/mais/vimaster.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Vimaster</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Celflex"><video data-src="videos/mais/celflex.mp4" poster="videos/posters/mais/celflex.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Celflex</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Celti"><video data-src="videos/mais/celti.mp4" poster="videos/posters/mais/celti.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Celti</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Zapex"><video data-src="videos/mais/zapex.mp4" poster="videos/posters/mais/zapex.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Zapex</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Nesher"><video data-src="videos/mais/nesher.mp4" poster="videos/posters/mais/nesher.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Nesher</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Strong"><video data-src="videos/mais/strong.mp4" poster="videos/posters/mais/strong.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Strong</span></button>
-      <button class="gal-item is-extra" type="button" aria-label="Assistir vídeo Zanzar"><video data-src="videos/mais/zanzar.mp4" poster="videos/posters/mais/zanzar.jpg" muted loop playsinline preload="none"></video><span class="gal-name">Zanzar</span></button>
-    </div>
-    <div class="gal-more-wrap"><button class="btn btn-ghost gal-more" id="galMore" type="button">Ver mais trabalhos (11)</button></div>
-  </div>
-</section>
-
 <!-- ANATOMIA DE UM VÍDEO -->
 <section id="anatomia" class="dark">
   <div class="container-layout">
@@ -532,14 +831,96 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <div class="anat-timeline" id="anatTimeline" aria-hidden="true"><div class="anat-progress" id="anatProgress"></div></div>
       </div>
       <ol class="anat-list" id="anatList">
-        <li><button class="anat-mark" type="button" data-t="0"><span class="anat-time">0:00</span><span class="anat-text"><strong>Gancho</strong>Começo com uma pergunta sobre metas para o próximo ano. Ela conversa com o momento (fim de ano) e faz a pessoa se identificar antes de perceber que é um anúncio.</span></button></li>
-        <li><button class="anat-mark" type="button" data-t="2"><span class="anat-time">0:02</span><span class="anat-text"><strong>Legendas que guiam</strong>As palavras-chave ganham tamanho e peso diferentes. Quem assiste sem som entende a mensagem inteira, e o olho sabe onde parar.</span></button></li>
-        <li><button class="anat-mark" type="button" data-t="4"><span class="anat-time">0:04</span><span class="anat-text"><strong>Marca no cenário</strong>A Associar aparece no fundo, com a decoração de Natal na mesa: a marca está presente sem interromper a conversa.</span></button></li>
-        <li><button class="anat-mark" type="button" data-t="5"><span class="anat-time">0:05</span><span class="anat-text"><strong>Oferta sempre visível</strong>A faixa “Planos a partir de R$ 69,90” fica fixa embaixo. A informação comercial acompanha o vídeo todo sem disputar atenção com a fala.</span></button></li>
-        <li><button class="anat-mark" type="button" data-t="9"><span class="anat-time">0:09</span><span class="anat-text"><strong>Troca de cenário</strong>Mudo de plano quando o assunto muda, de “o que é” para “o que você ganha”. A troca renova a atenção no meio do vídeo.</span></button></li>
-        <li><button class="anat-mark" type="button" data-t="18"><span class="anat-time">0:18</span><span class="anat-text"><strong>Chamada para ação</strong>“Tire essa decisão do papel” fecha o ciclo: a meta do começo vira ação, que é falar com a equipe e pedir uma cotação.</span></button></li>
-        <li><button class="anat-mark" type="button" data-t="26"><span class="anat-time">0:26</span><span class="anat-text"><strong>Tela final</strong>Logo, telefones e site juntos, para quem decidiu agir saber exatamente onde ir.</span></button></li>
+        <li><button class="anat-mark" type="button" data-t="0"><span class="anat-time">0:00</span><span class="anat-text"><span class="anat-now">Agora no vídeo</span><strong>Gancho</strong><span class="anat-desc">Começo com uma pergunta sobre metas para o próximo ano. Ela conversa com o momento (fim de ano) e faz a pessoa se identificar antes de perceber que é um anúncio.</span></span></button></li>
+        <li><button class="anat-mark" type="button" data-t="2"><span class="anat-time">0:02</span><span class="anat-text"><span class="anat-now">Agora no vídeo</span><strong>Legendas que guiam</strong><span class="anat-desc">As palavras-chave ganham tamanho e peso diferentes. Quem assiste sem som entende a mensagem inteira, e o olho sabe onde parar.</span></span></button></li>
+        <li><button class="anat-mark" type="button" data-t="5"><span class="anat-time">0:05</span><span class="anat-text"><span class="anat-now">Agora no vídeo</span><strong>Oferta sempre visível</strong><span class="anat-desc">A faixa “Planos a partir de R$ 69,90” fica fixa embaixo. A informação comercial acompanha o vídeo todo sem disputar atenção com a fala.</span></span></button></li>
+        <li><button class="anat-mark" type="button" data-t="9"><span class="anat-time">0:09</span><span class="anat-text"><span class="anat-now">Agora no vídeo</span><strong>Troca de cenário</strong><span class="anat-desc">Mudo de plano quando o assunto muda, de “o que é” para “o que você ganha”. A troca renova a atenção no meio do vídeo.</span></span></button></li>
+        <li><button class="anat-mark" type="button" data-t="18"><span class="anat-time">0:18</span><span class="anat-text"><span class="anat-now">Agora no vídeo</span><strong>Chamada para ação</strong><span class="anat-desc">“Tire essa decisão do papel” fecha o ciclo: a meta do começo vira ação, que é falar com a equipe e pedir uma cotação.</span></span></button></li>
+        <li><button class="anat-mark" type="button" data-t="26"><span class="anat-time">0:26</span><span class="anat-text"><span class="anat-now">Agora no vídeo</span><strong>Tela final</strong><span class="anat-desc">Logo, telefones e site juntos, para quem decidiu agir saber exatamente onde ir.</span></span></button></li>
       </ol>
+    </div>
+  </div>
+</section>
+
+<!-- MAIS TRABALHOS -->
+<section id="mais-trabalhos">
+  <div class="container-layout casesB galB-header">
+    <div class="casesB-left">
+      <div class="sec-label reveal">Galeria de trabalhos</div>
+      <h2 class="sec-title reveal">Outras marcas, outros <em>desafios</em></h2>
+    </div>
+    <div class="casesB-right reveal">
+      <p class="sec-sub">Uma seleção de produções audiovisuais desenvolvidas para clientes da Melquior, explorando diferentes segmentos, estilos e formas de comunicar.</p>
+    </div>
+  </div>
+
+  <div class="galB reveal" id="galB" role="group" aria-label="Galeria de trabalhos em movimento">
+    <button class="galB-arrow galB-prev" id="galPrev" type="button" aria-label="Trabalhos anteriores"></button>
+    <div class="galB-viewport" id="galViewport">
+      <div class="galB-track" id="galTrack">
+        <button class="gal-item wide-format" type="button" data-full="videos/mais/nesher-institucional.mp4" aria-label="Assistir vídeo Nesher (vídeo institucional)"><img src="videos/posters/mais/nesher-institucional.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Nesher<small>Vídeo institucional</small></span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/luanna-pacheco.mp4" aria-label="Assistir vídeo Luanna Pacheco Psicóloga"><img src="videos/posters/mais/luanna-pacheco.jpg?v=2" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Luanna Pacheco Psicóloga</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/uai-farma.mp4" aria-label="Assistir vídeo Uai Farma"><img src="videos/posters/mais/uai-farma.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Uai Farma</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/diva-princess.mp4" aria-label="Assistir vídeo Diva Princess"><img src="videos/posters/mais/diva-princess.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Diva Princess</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/kromos.mp4" aria-label="Assistir vídeo Kromos"><img src="videos/posters/mais/kromos.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Kromos</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/tako.mp4" aria-label="Assistir vídeo Tako Capotaria"><img src="videos/posters/mais/tako.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Tako Capotaria</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/igeo.mp4" aria-label="Assistir vídeo IGEO"><img src="videos/posters/mais/igeo.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>IGEO</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/mads.mp4" aria-label="Assistir vídeo Mads"><img src="videos/posters/mais/mads.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Mads</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/jp-planejados.mp4" aria-label="Assistir vídeo JP Planejados"><img src="videos/posters/mais/jp-planejados.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>JP Planejados</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/refrimar.mp4" aria-label="Assistir vídeo Refrimar"><img src="videos/posters/mais/refrimar.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Refrimar</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/incoterminas.mp4" aria-label="Assistir vídeo Incoterminas"><img src="videos/posters/mais/incoterminas.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Incoterminas</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/ticpull.mp4" aria-label="Assistir vídeo TicPull"><img src="videos/posters/mais/ticpull.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>TicPull</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/contagem-embalagens.mp4" aria-label="Assistir vídeo Contagem Embalagens"><img src="videos/posters/mais/contagem-embalagens.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Contagem Embalagens</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/vimaster.mp4" aria-label="Assistir vídeo Vimaster"><img src="videos/posters/mais/vimaster.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Vimaster</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/celflex.mp4" aria-label="Assistir vídeo Celflex"><img src="videos/posters/mais/celflex.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Celflex</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/celti.mp4" aria-label="Assistir vídeo Celti"><img src="videos/posters/mais/celti.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Celti</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/zapex.mp4" aria-label="Assistir vídeo Zapex"><img src="videos/posters/mais/zapex.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Zapex</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/nesher.mp4" aria-label="Assistir vídeo Nesher"><img src="videos/posters/mais/nesher.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Nesher</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/strong.mp4" aria-label="Assistir vídeo Strong"><img src="videos/posters/mais/strong.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Strong</span></span></button>
+        <button class="gal-item" type="button" data-full="videos/mais/zanzar.mp4" aria-label="Assistir vídeo Zanzar"><img src="videos/posters/mais/zanzar.jpg" alt="" loading="lazy" decoding="async" draggable="false"><span class="gal-play" aria-hidden="true"></span><span class="gal-name"><span>Zanzar</span></span></button>
+      </div>
+    </div>
+    <button class="galB-arrow galB-next" id="galNext" type="button" aria-label="Próximos trabalhos"></button>
+    <button class="galB-pause" id="galPause" type="button" aria-pressed="false" aria-label="Pausar movimento da galeria"></button>
+  </div>
+</section>
+
+<!-- O QUE EU FAÇO -->
+<section id="servicos">
+  <div class="container-layout">
+    <div class="sec-label reveal">Especialidades</div>
+    <h2 class="sec-title reveal">Do material bruto ao conteúdo <em>pronto</em></h2>
+    <div class="espB reveal">
+      <div class="espB-main">
+        <div class="espB-main-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2.5"/></svg></div>
+        <p class="espB-kicker">Foco principal</p>
+        <h3 class="espB-main-title">Edição de vídeo</h3>
+        <p class="espB-main-text">Transformo materiais brutos em narrativas audiovisuais, conduzindo cada etapa da edição, do gancho inicial ao corte final, com autonomia criativa e atenção ao ritmo, à estética e à mensagem.</p>
+        <div class="espB-pills"><span>Reels</span><span>Trends</span><span>Institucionais</span><span>Anúncios</span></div>
+      </div>
+      <div class="espB-list">
+        <div class="espB-row">
+          <div class="espB-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+          <div class="espB-body">
+            <h3 class="espB-name">Design para redes sociais</h3>
+            <p class="espB-text">Criação de posts, stories e peças para campanhas, traduzindo a identidade de cada marca em uma comunicação visual consistente.</p>
+          </div>
+        </div>
+        <div class="espB-row">
+          <div class="espB-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+          <div class="espB-body">
+            <h3 class="espB-name">Copy e legendas</h3>
+            <p class="espB-text">Desenvolvimento de textos, legendas e mensagens de tela alinhados ao tom de voz, ao público e aos objetivos da marca.</p>
+          </div>
+        </div>
+        <div class="espB-row">
+          <div class="espB-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/></svg></div>
+          <div class="espB-body">
+            <h3 class="espB-name">Direção de gravação</h3>
+            <p class="espB-text">Orientação criativa de enquadramentos, takes e cenas, conectando a captação do material às necessidades da edição e à narrativa final.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -547,9 +928,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
 <!-- FORMATOS -->
 <section id="formatos">
   <div class="container-layout formatos-header">
-    <div class="sec-label reveal">Formatos</div>
-    <h2 class="sec-title reveal">Do feed ao anúncio,<br>cada formato com <em>intenção</em></h2>
-    <p class="sec-sub reveal">Além dos vídeos, crio peças para todos os pontos de contato da marca nas redes.</p>
+    <h3 class="fmt-heading reveal">Do feed ao anúncio, cada formato com <em>intenção</em></h3>
   </div>
 
   <!-- POST — reativar quando as imagens videos/post-1.png e videos/post-2.png forem adicionadas
@@ -592,7 +971,7 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir anúncio 1"><video data-src="videos/ads-1.mp4" poster="videos/posters/ads-1.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir anúncio 2"><video data-src="videos/ads-2.mp4" poster="videos/posters/ads-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="formato-info">
       <div class="fmt-badge">Formato</div>
@@ -608,11 +987,11 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <button class="phone" type="button" aria-label="Assistir vídeo viral 1"><video data-src="videos/virais-1.mp4" poster="videos/posters/virais-1.jpg" muted loop playsinline preload="none"></video></button>
         <button class="phone" type="button" aria-label="Assistir vídeo viral 2"><video data-src="videos/virais-2.mp4" poster="videos/posters/virais-2.jpg" muted loop playsinline preload="none"></video></button>
       </div>
-      <span class="visual-hint">Toque para assistir com som</span>
+      <span class="visual-hint">Assistir vídeo</span>
     </div>
     <div class="formato-info">
       <div class="fmt-badge">Formato</div>
-      <h3 class="fmt-title">Trends e virais</h3>
+      <h3 class="fmt-title">Trends e conteúdo orgânico</h3>
       <p class="fmt-tagline">Alcance orgânico com timing</p>
       <p class="fmt-desc">Acompanho os áudios, formatos e desafios em alta e adapto cada tendência ao jeito da marca, para que ela apareça de forma natural, no momento certo, sem perder a identidade.</p>
     </div>
@@ -622,81 +1001,36 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
 <!-- SOBRE -->
 <section id="sobre">
   <div class="container-layout">
-    <div class="sec-label reveal">Sobre mim</div>
-    <div class="sobre-grid">
+    <div class="sobreB-top">
       <div>
-        <h2 class="sec-title reveal" style="margin-bottom:2rem;">Entendo de <em>pessoas</em><br>antes de entender de redes</h2>
+        <div class="sec-label reveal">Sobre mim</div>
+        <h2 class="sec-title reveal">Entendo de <em>pessoas</em><br>antes de entender de redes.</h2>
         <div class="sobre-text reveal">
-          <p>Comecei no atendimento ao cliente, lidando com perfis diferentes e aprendendo a escutar e a adaptar a comunicação. Essa experiência mudou a forma como enxergo o conteúdo: não como uma sequência de publicações, mas como uma conversa entre marca e público.</p>
-          <p>Hoje sou <strong>criadora de conteúdo na agência Melquior</strong>, com foco principal em vídeos. Recebo o material bruto e o tema, e cuido de toda a criação: escolho o gancho, o ritmo, a trilha, os textos e a legenda. Também crio posts, stories e outras peças para as redes.</p>
-          <p>Sou formada em <strong>Administração</strong> com <strong>MBA em Marketing, Criatividade e Inovação</strong>, o que me ajuda a criar pensando no objetivo do negócio, e não só na estética.</p>
-          <blockquote class="sobre-quote">"Conteúdo bom não depende de sorte algorítmica. Depende de clareza, intenção e de entender quem está do outro lado da tela."</blockquote>
+          <p>Minha trajetória começou no atendimento ao cliente, onde aprendi que uma boa comunicação começa pela capacidade de escutar e compreender pessoas.</p>
+          <p>Hoje, como <strong>Social Media &amp; Produtora de Vídeos</strong> na <strong>agência Melquior</strong>, transformo ideias e materiais brutos em narrativas audiovisuais, unindo criatividade, estratégia e autonomia.</p>
+          <p>Sou formada em <strong>Administração, com MBA em Marketing, Criatividade e Inovação</strong>, uma combinação que me permite criar conteúdos com sensibilidade estética e visão de negócio.</p>
         </div>
       </div>
-      <div class="sobre-side reveal">
-        <div class="stat-card"><div class="stat-num">45+</div><div class="stat-lbl">Marcas para as quais criei conteúdo</div></div>
-        <div class="stat-card"><div class="stat-num">10+</div><div class="stat-lbl">Segmentos diferentes</div></div>
-        <div class="stat-card"><div class="stat-num">MBA</div><div class="stat-lbl">Marketing, Criatividade e Inovação</div></div>
-        <div class="stat-card">
-          <div class="stat-lbl" style="margin-bottom:.75rem;">Ferramentas</div>
-          <div class="tools"><span class="tool">CapCut</span><span class="tool">Canva</span></div>
-        </div>
-      </div>
+      <div class="sobreB-photo reveal"><img src="img/ana-carolina.jpg" alt="Ana Carolina Santiago com fones de ouvido, em um escritório" width="900" height="944" loading="lazy"></div>
     </div>
-  </div>
-</section>
-
-<!-- O QUE EU FAÇO -->
-<section id="servicos">
-  <div class="container-layout">
-    <div class="sec-label reveal">O que eu faço</div>
-    <h2 class="sec-title reveal">Do material bruto<br>ao conteúdo <em>pronto</em></h2>
-    <div class="serv-grid reveal">
-      <div class="serv-card main">
-        <div class="serv-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
-        <h3 class="serv-name">Edição de vídeo <small>Foco principal</small></h3>
-        <p class="serv-text">Reels, trends, vídeos institucionais e anúncios. Recebo o material gravado e cuido de toda a construção, do gancho inicial ao corte final, com autonomia criativa e sem depender de roteiro.</p>
-      </div>
-      <div class="serv-card">
-        <div class="serv-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
-        <h3 class="serv-name">Posts, stories e peças</h3>
-        <p class="serv-text">Peças para feed, stories e campanhas, mantendo a identidade visual de cada marca.</p>
-      </div>
-      <div class="serv-card">
-        <div class="serv-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
-        <h3 class="serv-name">Copy e legendas</h3>
-        <p class="serv-text">Com o tema em mãos, escrevo legendas e textos de tela no tom de voz da marca.</p>
-      </div>
-      <div class="serv-card" style="grid-column:1 / -1;">
-        <div class="serv-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/></svg></div>
-        <h3 class="serv-name">Direção de gravação</h3>
-        <p class="serv-text">Quando necessário, oriento o videomaker no set: enquadramentos, takes e cenas pensados desde o início para a edição.</p>
-      </div>
+    <div class="sobreB-cards reveal">
+      <div class="sobreB-card"><span class="sobreB-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12.5h18M11 12.5v1.5h2v-1.5"/></svg></span><div class="sobreB-body"><div class="stat-lbl">Experiência</div><h3 class="sobreB-title">Agência Melquior</h3><p class="sobreB-sub">Social Media &amp; Produtora de Vídeos</p></div></div>
+      <div class="sobreB-card"><span class="sobreB-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z"/><path d="M6.5 11.6V16c1.5 1.4 3.4 2 5.5 2s4-.6 5.5-2v-4.4M21.5 9.5V15"/></svg></span><div class="sobreB-body"><div class="stat-lbl">Pós-graduação</div><h3 class="sobreB-title">MBA em</h3><p class="sobreB-sub">Marketing, Criatividade e Inovação</p></div></div>
+      <div class="sobreB-card"><span class="sobreB-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5.2 8.3 4.5 5 4.5H3v14h2c3.3 0 5.5.7 7 2 1.500-1.300 3.700-2 7-2h2v-14h-2c-3.300 0-5.500.700-7 2Z"/><path d="M12 6.5v14"/></svg></span><div class="sobreB-body"><div class="stat-lbl">Graduação</div><h3 class="sobreB-title">Administração</h3></div></div>
+      <div class="sobreB-card"><span class="sobreB-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19.500h20"/></svg></span><div class="sobreB-body"><div class="stat-lbl">Ferramentas</div><div class="tools"><span class="tool">CapCut</span><span class="tool">Canva</span></div></div></div>
     </div>
+    <blockquote class="sobreB-quote reveal"><span>Conteúdo bom não depende de sorte algorítmica.<br>Depende de clareza, intenção e de entender quem está do outro lado da tela.</span></blockquote>
   </div>
 </section>
 
 <!-- PROCESSO -->
-<section id="processo" class="dark">
-  <div class="container-layout">
-    <div class="sec-label reveal">Como eu crio</div>
-    <h2 class="sec-title reveal">Decisões criativas<br>em cada <em>segundo</em></h2>
-    <p class="sec-sub reveal">Cada corte é uma escolha. É isso que separa um vídeo que passa de um vídeo que prende.</p>
-    <div class="steps reveal">
-      <div class="step"><span class="step-num">01</span><h3 class="step-title">Entender o <em>tema</em></h3><p class="step-text">Antes de abrir o editor, entendo o que a marca quer dizer e para quem.</p></div>
-      <div class="step"><span class="step-num">02</span><h3 class="step-title">Escolher a <em>abordagem</em></h3><p class="step-text">Trend, conteúdo real, institucional ou anúncio: o formato certo para o objetivo.</p></div>
-      <div class="step"><span class="step-num">03</span><h3 class="step-title">Criar e <em>editar</em></h3><p class="step-text">Gancho nos primeiros segundos, ritmo, trilha e texto na tela para quem assiste sem som.</p></div>
-      <div class="step"><span class="step-num">04</span><h3 class="step-title">Finalizar e <em>entregar</em></h3><p class="step-text">Legenda escrita, revisão de detalhes e conteúdo pronto para publicar.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- MARCAS -->
 <section id="marcas">
   <div class="container-layout">
     <div class="sec-label reveal">Experiência</div>
-    <h2 class="sec-title reveal">Marcas para as quais<br>criei <em>conteúdo</em></h2>
-    <div class="marquee-wrap reveal" aria-label="Marcas para as quais criei conteúdo">
+    <h2 class="sec-title reveal">Marcas para as quais criei <em>conteúdo</em></h2>
+  </div>
+  <div class="marquee-wrap reveal" aria-label="Marcas para as quais criei conteúdo">
       <div class="marquee-track" id="marqueeTrack">
         <span class="marquee-item">Zanzar</span>
         <span class="marquee-item">Mads</span>
@@ -742,37 +1076,39 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
         <span class="marquee-item">Hidrocel</span>
         <span class="marquee-item">Portal das Águas</span>
       </div>
-    </div>
   </div>
 </section>
 
 <!-- CONTATO -->
 <section id="contato" class="dark">
   <div class="container-layout">
-    <div class="sec-label reveal">Contato</div>
-    <h2 class="sec-title reveal" style="font-size:clamp(36px,5vw,64px);">Vamos criar algo<br>com <em>propósito?</em></h2>
-    <p class="sec-sub reveal">Para oportunidades, projetos ou só uma conversa sobre conteúdo, fique à vontade para me chamar.</p>
-    <div class="cta-contacts reveal">
-      <a href="https://www.linkedin.com/in/anacarolina-midia/" class="cta-link" target="_blank" rel="noopener noreferrer">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="#d4aa70" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-        LinkedIn
+    <h2 class="sec-title reveal">Vamos criar algo com <em>propósito?</em></h2>
+    <p class="sec-sub reveal">Estou aberta a novas oportunidades profissionais, projetos e conexões que valorizem a criatividade e a comunicação.</p>
+    <div class="ctaB reveal">
+      <a href="https://wa.me/5531998372929" class="ctaB-main" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.300 8.300c-.300 1 .300 2.600 1.700 4s3 2 4 1.700l.700-1.300-1.700-1-.800.700c-.700-.300-1.600-1.200-1.900-1.900l.700-.800-1-1.700-1.700.300Z" fill="currentColor" stroke="none"/></svg>
+        Conversar pelo WhatsApp
       </a>
-      <a href="mailto:anacarolinacssantiago@gmail.com" class="cta-link">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d4aa70" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        anacarolinacssantiago@gmail.com
-      </a>
-      <a href="https://wa.me/5531998372929" class="cta-link" target="_blank" rel="noopener noreferrer">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d4aa70" stroke-width="1.5" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-        (31) 99837-2929
-      </a>
+      <div class="ctaB-links">
+        <a href="https://www.linkedin.com/in/anacarolina-midia/" class="ctaB-link" target="_blank" rel="noopener noreferrer">
+          <svg class="ctaB-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn <svg class="ctaB-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+        <a href="mailto:anacarolinacssantiago@gmail.com" class="ctaB-link">
+          <svg class="ctaB-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          E-mail <svg class="ctaB-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
-  <p>Ana Carolina Santiago · <span id="year">2026</span></p>
-  <p>Edição de vídeo · Design para redes · Copy</p>
+<footer class="footB">
+  <div class="footB-inner">
+    <p class="footB-name">Ana Carolina <em>Santiago</em></p>
+    <p class="footB-role">Social Media &amp; Produção Audiovisual</p>
+  </div>
 </footer>
 
 <!-- LIGHTBOX -->
@@ -782,10 +1118,11 @@ footer p{font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em;}
     <img id="lightboxImg" alt="" hidden>
     <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fechar">✕</button>
   </div>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Vídeo anterior"></button>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Próximo vídeo"></button>
 </div>
 
 <script>
-document.getElementById('year').textContent = new Date().getFullYear();
 
 // Menu mobile
 const nav = document.getElementById('nav');
@@ -837,16 +1174,17 @@ const lbClose = document.getElementById('lightboxClose');
 let lastFocus = null;
 
 function openLightbox(trigger) {
+  lightbox.classList.remove('has-nav');
   const vid = trigger.querySelector('video');
   const img = trigger.querySelector('img');
   lastFocus = trigger;
   lbInner.classList.toggle('is-post', trigger.classList.contains('post-format'));
   lbInner.classList.toggle('is-wide', trigger.classList.contains('wide-format'));
   anatVideo.pause();
-  if (vid) {
+  if (vid || trigger.dataset.full) {
     lbImg.hidden = true;
     lbVideo.hidden = false;
-    lbVideo.src = vid.dataset.src;
+    lbVideo.src = trigger.dataset.full || vid.dataset.src;
     lbVideo.muted = false;
     lbVideo.play().catch(() => {});
   } else if (img) {
@@ -866,26 +1204,112 @@ function closeLightbox() {
   lbVideo.removeAttribute('src');
   lbVideo.load();
   document.body.style.overflow = '';
-  if (lastFocus) lastFocus.focus();
+  if (lastFocus) lastFocus.focus({preventScroll: true});
 }
 // Clicar em qualquer vídeo ou imagem abre direto em tamanho maior
 document.querySelectorAll('.phone').forEach(p => p.addEventListener('click', () => openLightbox(p)));
-// Mais trabalhos: prévia ao passar o mouse, clique abre com som
-document.querySelectorAll('.gal-item').forEach(item => {
-  const v = item.querySelector('video');
-  item.addEventListener('mouseenter', () => {
-    if (!matchMedia('(hover:hover)').matches || reduceMotion) return;
-    if (!v.getAttribute('src')) v.src = v.dataset.src;
-    v.play().catch(() => {});
+// Galeria de trabalhos: faixa contínua em loop, pausa ao passar o mouse, setas e navegação no vídeo ampliado
+(() => {
+  const wrap = document.getElementById('galB');
+  const vp = document.getElementById('galViewport');
+  const track = document.getElementById('galTrack');
+  const pauseBtn = document.getElementById('galPause');
+  const originals = [...track.children];
+  const n = originals.length;
+  originals.forEach((el, i) => { el.dataset.i = i; });
+  for (let k = 0; k < 2; k++) originals.forEach(el => {
+    const c = el.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    c.tabIndex = -1;
+    track.appendChild(c);
   });
-  item.addEventListener('mouseleave', () => v.pause());
-  item.addEventListener('click', () => { v.pause(); openLightbox(item); });
-});
-document.getElementById('galMore').addEventListener('click', () => {
-  document.getElementById('galGrid').classList.add('show-all');
-  const first = document.querySelector('.gal-item.is-extra');
-  if (first) first.focus({preventScroll:true});
-});
+
+  const SPEED = 36; // px por segundo
+  let setW = 0, pos = 0, speed = 0, nudge = 0, last = 0, current = 0;
+  let userPaused = reduceMotion, hover = false, touching = false, touchEnd = 0, visible = false;
+
+  const measure = () => {
+    const w = track.children[n].offsetLeft - track.children[0].offsetLeft;
+    if (!w) return;
+    if (setW) pos = pos / setW * w; else pos = w;
+    setW = w;
+    vp.scrollLeft = pos;
+  };
+  const wrapPos = () => {
+    if (!setW) return;
+    while (pos < setW * 0.5) pos += setW;
+    while (pos >= setW * 1.5) pos -= setW;
+  };
+  const focusInside = () => { try { return wrap.matches(':has(:focus-visible)'); } catch (e) { return false; } };
+  const setPauseUI = () => {
+    pauseBtn.setAttribute('aria-pressed', userPaused);
+    pauseBtn.setAttribute('aria-label', userPaused ? 'Retomar movimento da galeria' : 'Pausar movimento da galeria');
+  };
+
+  function tick(t) {
+    const dt = Math.min(60, t - (last || t));
+    last = t;
+    if (setW) {
+      if (Math.abs(vp.scrollLeft - pos) > 2) pos = vp.scrollLeft; // a pessoa arrastou
+      const paused = userPaused || hover || touching || (t - touchEnd < 1800) || !visible
+        || lightbox.classList.contains('active') || focusInside();
+      if (paused) speed = 0; else speed += (1 - speed) * Math.min(1, dt / 450);
+      pos += speed * SPEED * dt / 1000; // cards andam da direita para a esquerda
+      if (Math.abs(nudge) > 0.5) { const d = nudge * Math.min(1, dt / 160); pos += d; nudge -= d; }
+      wrapPos();
+      vp.scrollLeft = pos;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const finePointer = matchMedia('(hover:hover) and (pointer:fine)');
+  wrap.addEventListener('mouseenter', () => { if (finePointer.matches) hover = true; });
+  wrap.addEventListener('mouseleave', () => { hover = false; });
+  vp.addEventListener('touchstart', () => { touching = true; }, {passive: true});
+  const endTouch = () => { touching = false; touchEnd = performance.now(); };
+  vp.addEventListener('touchend', endTouch, {passive: true});
+  vp.addEventListener('touchcancel', endTouch, {passive: true});
+
+  const stepSize = () => (originals[1].offsetLeft - originals[0].offsetLeft) * (innerWidth < 700 ? 1 : 3);
+  document.getElementById('galPrev').addEventListener('click', () => { nudge -= stepSize(); });
+  document.getElementById('galNext').addEventListener('click', () => { nudge += stepSize(); });
+  wrap.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { nudge -= stepSize() / (innerWidth < 700 ? 1 : 3); }
+    if (e.key === 'ArrowRight') { nudge += stepSize() / (innerWidth < 700 ? 1 : 3); }
+  });
+  // ao navegar por teclado, traz o card focado para dentro da faixa
+  originals.forEach(el => el.addEventListener('focus', () => {
+    if (!el.matches(':focus-visible')) return;
+    const r = el.getBoundingClientRect(), v = vp.getBoundingClientRect();
+    if (r.left < v.left + 60 || r.right > v.right - 60) nudge += (r.left + r.width / 2) - (v.left + v.width / 2);
+  }));
+
+  pauseBtn.addEventListener('click', () => { userPaused = !userPaused; setPauseUI(); });
+  setPauseUI();
+
+  const open = (i) => {
+    current = (i + n) % n;
+    openLightbox(originals[current]);
+    lightbox.classList.add('has-nav');
+  };
+  track.addEventListener('click', (e) => {
+    const b = e.target.closest('.gal-item');
+    if (b) open(+b.dataset.i);
+  });
+  document.getElementById('lightboxPrev').addEventListener('click', () => open(current - 1));
+  document.getElementById('lightboxNext').addEventListener('click', () => open(current + 1));
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('active') || !lightbox.classList.contains('has-nav')) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); open(current - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); open(current + 1); }
+  });
+
+  new IntersectionObserver((en) => { visible = en[0].isIntersecting; }, {rootMargin: '100px'}).observe(wrap);
+  addEventListener('resize', measure);
+  addEventListener('load', measure);
+  measure();
+  requestAnimationFrame(tick);
+})();
 
 // Anatomia: marcações sincronizadas com o vídeo
 const anatVideo = document.getElementById('anatVideo');
@@ -951,6 +1375,101 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLight
   wrap.addEventListener('touchstart', e => start(e.touches[0].pageX), { passive: true });
   wrap.addEventListener('touchmove', e => move(e.touches[0].pageX), { passive: true });
   wrap.addEventListener('touchend', end);
+})();
+
+// ── Opção B ──
+const reelBtn = document.getElementById('reelBtn');
+videoObs.observe(reelBtn.querySelector('video'));
+reelBtn.addEventListener('click', () => openLightbox(reelBtn));
+const anatList = document.getElementById('anatList');
+anatVideo.addEventListener('play', () => anatList.classList.add('playing'));
+anatVideo.addEventListener('pause', () => anatList.classList.remove('playing'));
+anatVideo.addEventListener('ended', () => anatList.classList.remove('playing'));
+
+// Rolagem em etapas: primeira tela → cabeçalho dos trabalhos → cada cliente centralizado → último cliente + frase
+(() => {
+  const NAV = 64;
+  const header = document.querySelector('#trabalhos .cases-header');
+  const cards = [...document.querySelectorAll('#trabalhos .case-card')];
+  const closing = document.querySelector('#trabalhos .versatil');
+  const lightboxEl = document.getElementById('lightbox');
+  let busy = false;
+  const top = (el) => el.getBoundingClientRect().top + scrollY;
+  const centerOf = (a, b) => {
+    const t = top(a), bt = top(b) + b.offsetHeight;
+    const avail = innerHeight - NAV;
+    return Math.max(0, Math.round(t - NAV - Math.max(6, (avail - (bt - t)) / 2)));
+  };
+  const stops = () => {
+    const list = [0, Math.round(top(header) - 96)];
+    cards.slice(0, -1).forEach(c => list.push(centerOf(c, c)));
+    const last = cards[cards.length - 1];
+    const p = closing.querySelector('p') || closing;
+    list.push(centerOf(last, p));
+    const anat = document.querySelector('#anatomia .container-layout');
+    if (anat) list.push(anat.offsetHeight <= innerHeight - NAV ? centerOf(anat, anat) : Math.round(top(anat) - NAV - 20));
+    const q = (sel) => document.querySelector(sel);
+    const fit = (a, b) => (top(b) + b.offsetHeight - top(a)) <= innerHeight - NAV - 12;
+    const block = (a, b) => fit(a, b) ? centerOf(a, b) : Math.round(top(a) - NAV - 20);
+    // Galeria centralizada
+    const galH = q('#mais-trabalhos .galB-header'), gal = q('#mais-trabalhos .galB');
+    if (galH && gal) list.push(block(galH, gal));
+    // Especialidades: base dos cards perto do fim da tela, sem mostrar a seção de baixo
+    const espL = q('#servicos .sec-label'), esp = q('#servicos .espB'), fmtH = q('#formatos .formatos-header');
+    if (espL && esp) {
+      let y = Math.round(top(esp) + esp.offsetHeight + 70 - innerHeight);
+      y = Math.min(y, Math.round(top(espL) - NAV - 20));
+      if (fmtH) y = Math.min(y, Math.round(top(fmtH) - innerHeight - 8));
+      list.push(y);
+    }
+    // Formatos: título no topo com o primeiro card, depois cada card centralizado
+    const fmts = [...document.querySelectorAll('#formatos .formato-card')];
+    if (fmtH && fmts.length) {
+      list.push(fit(fmtH, fmts[0]) ? Math.round(top(fmtH) - NAV - 36) : Math.round(top(fmtH) - NAV - 20));
+      fmts.forEach((c, i) => { if (i > 0 || !fit(fmtH, c)) list.push(centerOf(c, c)); });
+    }
+    // Sobre mim centralizada
+    const sobre = q('#sobre .container-layout');
+    if (sobre) list.push(block(sobre, sobre));
+    const out = [];
+    list.forEach(v => { if (!out.length || v > out[out.length - 1] + 60) out.push(v); });
+    return out;
+  };
+  const enabled = () => innerWidth > 900 && matchMedia('(hover:hover) and (pointer:fine)').matches && !lightboxEl.classList.contains('active')
+    && document.getElementById('trabalhos').offsetTop <= innerHeight + 40
+    && cards.every(c => c.offsetHeight <= innerHeight - NAV);
+  const go = (y) => {
+    busy = true;
+    window.scrollTo({top: y, behavior: reduceMotion ? 'auto' : 'smooth'});
+    setTimeout(() => { busy = false; }, 850);
+  };
+  const step = (dir) => {
+    if (!enabled()) return false;
+    const list = stops(), y = scrollY, lastStop = list[list.length - 1];
+    if (y > lastStop + 8) return false;
+    if (dir > 0) {
+      const next = list.find(v => v > y + 8);
+      if (next === undefined) return false;
+      go(next); return true;
+    }
+    const prev = [...list].reverse().find(v => v < y - 8);
+    if (prev === undefined) return false;
+    go(prev); return true;
+  };
+  addEventListener('wheel', (e) => {
+    if (e.ctrlKey) return;
+    if (busy) { e.preventDefault(); return; }
+    if (Math.abs(e.deltaY) < 4) return;
+    if (step(e.deltaY > 0 ? 1 : -1)) e.preventDefault();
+  }, {passive: false});
+  addEventListener('keydown', (e) => {
+    const down = ['ArrowDown', 'PageDown'].includes(e.key) || (e.key === ' ' && !e.shiftKey);
+    const up = ['ArrowUp', 'PageUp'].includes(e.key) || (e.key === ' ' && e.shiftKey);
+    if (!down && !up) return;
+    if (e.key === ' ' && /^(INPUT|TEXTAREA|BUTTON|VIDEO|A)$/.test(document.activeElement.tagName)) return;
+    if (busy) { e.preventDefault(); return; }
+    if (step(down ? 1 : -1)) e.preventDefault();
+  });
 })();
 </script>
 </body>
